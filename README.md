@@ -27,10 +27,10 @@ wei@github:~$ ./streak.sh
 
   contributions        1,467       in 2026
   total contributions  3,941       Mar 25, 2011 - present
-  current streak       3 days      Dec 11, 2026 - Dec 13, 2026
+  current streak       0 days      -
   longest streak       27 days     Sep 3, 2026 - Sep 29, 2026
 
-  last updated 2026-12-14 UTC
+  last updated 2026-12-16 UTC
 ```
 <!-- streak:end -->
 
